@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV de Eloy Rosales Hernández - Desarrollador Web y Especialista SEO">
+    <title>CV | Eloy Rosales Hernández</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #2c3e50; /* Azul oscuro elegante */
+            --accent-color: #2980b9; /* Azul más claro para enlaces */
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+            --section-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--section-bg);
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        /* Encabezado */
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            margin-bottom: 5px;
+            font-size: 2.5em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: var(--accent-color);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            font-size: 0.95em;
+            color: #555;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .contact-info a {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-info a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Secciones */
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+
+        .job, .education-item {
+            margin-bottom: 25px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+
+        .company {
+            font-weight: 700;
+            font-size: 1.1em;
+            color: var(--primary-color);
+        }
+
+        .role {
+            font-style: italic;
+            color: #666;
+        }
+
+        .date {
+            font-size: 0.9em;
+            color: #888;
+            background: #eee;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+        }
+
+        ul li::before {
+            content: "•";
+            color: var(--accent-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Grid para Habilidades */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category h3 {
+            font-size: 1em;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        /* Botón de descarga/acción (Opcional) */
+        .btn-action {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .btn-action:hover {
+            background-color: var(--accent-color);
+        }
+
+        /* Responsivo */
+        @media (max-width: 600px) {
+            .container { padding: 20px; }
+            h1 { font-size: 1.8em; }
+            .job-header { flex-direction: column; }
+            .date { margin-top: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Eloy Rosales Hernández</h1>
+            <div class="subtitle">Desarrollador Web (AI-Assisted) & Especialista SEO Técnico</div>
+            
+            <div class="contact-info">
+                <span><i class="fas fa-map-marker-alt"></i> Huixquilucan, Edo. Méx.</span>
+                <span><i class="fas fa-phone"></i> 5512906477</span>
+                <span><i class="fas fa-envelope"></i> rosaleseloy94@gmail.com</span>
+            </div>
+            <div class="contact-info" style="margin-top: 10px;">
+                <a href="https://www.linkedin.com/in/eloy-rosales" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://eloy96.github.io/portafolio-eloy/" target="_blank"><i class="fab fa-github"></i> Portafolio</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>Perfil Profesional</h2>
+            <p>
+                Técnico programador y estudiante de Ingeniería en Sistemas con perfil híbrido: combino el <strong>Desarrollo Web Ágil (asistido por IA)</strong> con una sólida trayectoria en <strong>Estrategia SEO y Marketing Digital</strong>. Especialista en orquestar soluciones tecnológicas (Google Apps Script, JavaScript, APIs) que resuelven problemas de negocio reales, logrando ahorros operativos significativos y aumentos en ventas. Experiencia comprobada en entornos E-commerce, optimización técnica y automatización.
+            </p>
+        </section>
+
+        <section>
+            <h2>Experiencia Laboral</h2>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <span class="company">LUMEN</span> | <span class="role">Desarrollador Web In-House & Content SEO</span>
+                    </div>
+                    <span class="date">Junio 2023 – Actualidad</span>
+                </div>
+                <ul>
+                    <li><strong>Logro clave:</strong> Lideré el desarrollo full-stack in-house del sistema "Impresiones Digitales Lumen", evitando un gasto de <strong>$700,000 MXN</strong> en proveedores externos.</li>
+                    <li>Implementé la pasarela de pagos <strong>Conekta</strong> y desarrollé el backend de gestión de pedidos utilizando <strong>Google Apps Script</strong> y Google Sheets.</li>
+                    <li>Desarrollé el micrositio interactivo "Concurso Scooters" usando HTML5, CSS3 y JavaScript (validación de tickets, cronómetros), generando ventas millonarias en temporada escolar.</li>
+                    <li>Recuperé y estabilicé el tráfico orgánico en un <strong>5.2%</strong> tras auditoría técnica profunda y corrección de errores de indexación con Semrush.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <span class="company">FARMALISTO</span> | <span class="role">Especialista SEO</span>
+                    </div>
+                    <span class="date">Septiembre 2019 – Febrero 2023</span>
+                </div>
+                <ul>
+                    <li>Planificación y ejecución de estrategias de contenido SEO para categorías clave (Farmacia, Dermocosmética).</li>
+                    <li>Implementación de datos estructurados (Schema Markup) y gestión de etiquetas con Google Tag Manager.</li>
+                    <li>Colaboración en PrestaShop para creación de landing pages comparativas, mejorando la UX y retención de usuarios.</li>
+                    <li>Monitoreo de KPIs y salud del sitio con Screaming Frog y Google Analytics.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Habilidades Técnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Desarrollo & IA</h3>
+                    <ul>
+                        <li>HTML5, CSS3, JavaScript</li>
+                        <li>Google Apps Script</li>
+                        <li>Prompt Engineering (Gemini/ChatGPT)</li>
+                        <li>APIs (Conekta)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>SEO & Analítica</h3>
+                    <ul>
+                        <li>Google Analytics (GA4)</li>
+                        <li>Search Console & Semrush</li>
+                        <li>Screaming Frog</li>
+                        <li>Google Tag Manager</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Software & CMS</h3>
+                    <ul>
+                        <li>PrestaShop (Básico)</li>
+                        <li>Photoshop</li>
+                        <li>Microsoft Office</li>
+                        <li>VS Code</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Educación y Certificaciones</h2>
+            
+            <div class="education-item">
+                <strong>Ingeniería en Sistemas Computacionales (En curso)</strong><br>
+                Universidad UMOV | 2024 – Presente
+            </div>
+            <div class="education-item">
+                <strong>Técnico Programador</strong><br>
+                CECYTEM Huixquilucan | 2016 – 2019
+            </div>
+            
+            <div style="margin-top: 15px;">
+                <strong>Certificaciones:</strong>
+                <ul>
+                    <li>Análisis de Datos (Coursera)</li>
+                    <li>SEO y Posicionamiento (Udemy)</li>
+                    <li>Google Ads (Udemy)</li>
+                    <li>Google Analytics (Conceptos Básicos)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Idiomas</h2>
+            <p>
+                <strong>Español:</strong> Nativo | 
+                <strong>Inglés:</strong> A1 (Básico) | 
+                <strong>Japonés:</strong> N5 (Básico)
+            </p>
+        </section>
+
+        <footer style="text-align: center; margin-top: 50px; font-size: 0.8em; color: #888;">
+            <p>&copy; 2026 Eloy Rosales Hernández. Diseñado con código propio.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
